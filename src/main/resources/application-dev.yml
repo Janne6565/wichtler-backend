@@ -1,0 +1,10 @@
+# Local development: plain-HTTP cookies and the dev admin sign-in (no SSO needed).
+wichtler:
+  cookie:
+    secure: false
+  dev-login:
+    enabled: true
+
+logging:
+  level:
+    com.janne6565.wichtler: DEBUG

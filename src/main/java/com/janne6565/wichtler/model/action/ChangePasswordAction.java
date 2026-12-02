@@ -1,0 +1,6 @@
+package com.janne6565.wichtler.model.action;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+
+public record ChangePasswordAction(@NotBlank @Size(min = 8, max = 128) String newPassword) {}
